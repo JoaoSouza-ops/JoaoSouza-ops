@@ -33,7 +33,3 @@
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ---
-
-### 📈 Atividade no GitHub
-
-> 💡 *Dica: se quiser adicionar cards de estatísticas (`github-readme-stats`), teste após publicar porque a instância pública costuma ficar instável — manter o README limpo com foco nos projetos costuma funcionar melhor com recrutadores.*
