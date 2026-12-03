@@ -16,11 +16,14 @@
 | **[Acesso Facial](https://github.com/JoaoSouza-ops/acesso-facial)** | Backend e módulo de IA para reconhecimento facial com controle de acesso (RBAC), comunicação em tempo real via WebSocket e suíte de testes. | `Python` `Visão Computacional` `WebSocket` `RBAC` |
 | **[SmartBuildings App](https://github.com/JoaoSouza-ops/smartbuildings-app)** | Interface Web e Mobile integrada ao backend de reconhecimento facial do projeto SmartBuildings. | `TypeScript` `React Native` `Expo` |
 | **[EasyFood API](https://github.com/JoaoSouza-ops/SoftwareArchitecture)** | API REST de restaurantes com autenticação JWT, processamento de imagens e decisões arquiteturais documentadas em ADRs. | `Node.js` `Express 5` `Prisma` `SQLite` `ADR` |
+| **[TechCommerce Serverless](https://github.com/JoaoSouza-ops/projeto-techcommerce)** | Pipeline de pedidos 100% Serverless e orientado a eventos na AWS com Lambda, EventBridge, S3, SNS e IaC (CloudFormation). | `AWS` `Python` `EventBridge` `Serverless` `CloudFormation` |
 
 ---
 
 ### 🧰 Tecnologias e Ferramentas
 
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=for-the-badge&logo=awslambda&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
